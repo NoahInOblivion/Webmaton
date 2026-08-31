@@ -4,3 +4,4 @@ dist/
 *.log
 screenshots/
 .DS_Store
+Project-Log.md
