@@ -88,7 +88,7 @@ Steps: llm_plan_generated → browser_opened → navigated_to_url →
 ### Install & run
 
 ```bash
-git clone https://github.com/NUll-O7/Webmaton.git
+git clone https://github.com/NoahInOblivion/Webmaton.git
 cd Webmaton
 
 cp .env.example .env
